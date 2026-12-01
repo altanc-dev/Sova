@@ -1,0 +1,16 @@
+# secrets
+sowa_secrets.py
+credentials.json
+token*.json
+sova_token.txt
+*.ppn
+
+# temp audio
+*.wav
+*.mp3
+
+# python
+__pycache__/
+*.pyc
+.venv/
+sowa_env/
