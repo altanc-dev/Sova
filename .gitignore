@@ -1,16 +1,25 @@
-# secrets
-sowa_secrets.py
-credentials.json
-token*.json
-sova_token.txt
-*.ppn
-
-# temp audio
-*.wav
-*.mp3
-
-# python
+# Python
 __pycache__/
 *.pyc
-.venv/
-sowa_env/
+
+# Personal data (never public)
+memory/
+data/
+backups/
+patches/
+*patch*.json
+
+# Secrets
+sowa_secrets.py
+sova_secrets.py
+*token*
+credentials.json
+*.env
+
+# Recordings, logs, debug output
+*.wav
+*.mp3
+*.log
+wake_log.txt
+*debug*.html
+16_light_brightness_pi.json
